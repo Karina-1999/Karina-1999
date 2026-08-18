@@ -2,13 +2,12 @@
 
 ### Обо мне
 - Студентка, учусь на специальности информационные системы и программирование в ИСПО СПБПУ, 3 курс
-- Изучаю iOS-разработку на Swift, Android-разработку на Kotlin
-- Сейчас активно работаю с Swift, Kotlin, Xcode, Android Studio, Git
+- Изучаю Android-разработку на Kotlin
+- Сейчас активно работаю с Kotlin, Android Studio, Git
 
 ### Технологии, которые я изучаю
-- Язык: Swift, Kotlin
-- Инструменты: Xcode, Git, GitHub, Android Studio
-- Фреймворки: UIKit и SwiftUI (в процессе изучения)
+- Язык: Kotlin
+- Инструменты: Git, GitHub, Android Studio
 
 ### Контактные данные:
 - Telegram: @Corochevce
