@@ -10,29 +10,26 @@ Kotlin · Android · Jetpack Compose
 
 ### `STACK`
 
-**Kotlin** · **Android SDK** · **Jetpack Compose**
-Coroutines · REST API · JSON · Kotlinx Serialization
+**Kotlin** · **Android SDK** · **Jetpack Compose**  
+Coroutines · REST API · JSON · Kotlinx Serialization  
 Git · GitHub · Gradle
 
 ---
 
 ### `PROJECTS`
 
-**[ShopFlow](https://github.com/Karina-1999)**
+**[ShopFlow](https://github.com/Karina-1999/ShopFlow)**
 Android shopping application · Kotlin · Jetpack Compose
 
-**[Network Learning](https://github.com/Karina-1999)**
+**[Network Learning](https://github.com/Karina-1999/JSON-Serialization-Deserialization)**
 REST API · JSON · Kotlinx Serialization
 
 ---
 
 ### `NOW`
 
-Android Architecture
-Networking
-Coroutines
-Jetpack
-Clean Code
+`Android Architecture` · `Networking` · `Coroutines`  
+`Jetpack` · `Clean Code`
 
 ---
 
