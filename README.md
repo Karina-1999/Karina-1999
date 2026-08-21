@@ -38,6 +38,6 @@ Clean Code
 
 ### `CONTACT`
 
-[Telegram](https://t.me/Chorochevce) · [Email](mailto:phantom.kot2007@yandex.ru)
+[Telegram](https://t.me/Corochevce) · [Email](mailto:phantom.kot2007@yandex.ru)
 
 ---
