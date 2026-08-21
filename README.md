@@ -4,8 +4,6 @@
 
 Kotlin · Android · Jetpack Compose
 
-> Building, learning, and getting better one project at a time.
-
 ---
 
 ### `STACK`
