@@ -1,33 +1,43 @@
-Hi, I’m Karina 👋
-Junior Android Developer in progress 📱
-I’m an IT student focused on Android development with Kotlin.
-I learn by building projects and gradually improving my understanding of Android development, clean code and application architecture.
-⸻ 
-🛠️ Skills
-* Kotlin
-* Android SDK
-* Jetpack Compose
-* Android Studio
-* Coroutines
-* REST API
-* JSON
-* Kotlinx Serialization
-* Git & GitHub
-* Grade
-⸻
-🚀 Projects
-* 🛒 ShopFlow — Android shopping application built with Kotlin and Jetpack Compose
-* 🌐 Network Learning — working with REST APIs, JSON and kotlinx.serialization
-⸻
-🎯 Currently learning
-* Android application architecture
-* Networking
-* Coroutines
-* Jetpack libraries
-* Clean Code
-⸻
-📫 Contact
-* 📧 Email: phantom.kot2007@yandex.ru
-* 💻 GitHub: Karina-1999
-⸻
-⭐ Thanks for visiting my profile!
+# Karina 👋
+
+**Android Developer in progress**
+
+Kotlin · Android · Jetpack Compose
+
+> Building, learning, and getting better one project at a time.
+
+---
+
+### `STACK`
+
+**Kotlin** · **Android SDK** · **Jetpack Compose**
+Coroutines · REST API · JSON · Kotlinx Serialization
+Git · GitHub · Gradle
+
+---
+
+### `PROJECTS`
+
+**[ShopFlow](https://github.com/Karina-1999)**
+Android shopping application · Kotlin · Jetpack Compose
+
+**[Network Learning](https://github.com/Karina-1999)**
+REST API · JSON · Kotlinx Serialization
+
+---
+
+### `NOW`
+
+Android Architecture
+Networking
+Coroutines
+Jetpack
+Clean Code
+
+---
+
+### `CONTACT`
+
+[Telegram](https://t.me/Chorochevce) · [Email](mailto:phantom.kot2007@yandex.ru)
+
+---
